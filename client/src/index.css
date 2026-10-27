@@ -1,1 +1,25 @@
 @import 'tailwindcss';
+
+
+@theme{
+    --color-primaryColor: #285337;
+    --color-secondaryColor: #b4e33f;
+    --color-backgroundColor: #f4f4f4;
+    --color-textColor: #343434;
+
+    --spacing-pdLayout: 20px;
+
+    --font-manrope: "Manrope", sans-serif;
+    --font-inter: "Inter", sans-serif;
+
+}
+
+@layer base{
+    *{
+        font-family: var(--font-inter);
+    }
+    body{
+        width: 100%;
+        height: 100vh; 
+    }
+}
