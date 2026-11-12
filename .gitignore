@@ -1,0 +1,8 @@
+# environment variables
+*.env
+
+# python compiled files
+*.pyc
+
+# python cpython files
+*.cpython-* 
