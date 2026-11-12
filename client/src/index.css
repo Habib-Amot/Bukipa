@@ -2,12 +2,14 @@
 
 
 @theme{
-    --color-primaryColor: #285337;
+    --color-primaryColor: /* #285337 */#1DB954;
     --color-secondaryColor: #b4e33f;
     --color-backgroundColor: #f4f4f4;
     --color-textColor: #343434;
 
-    --spacing-pdLayout: 20px;
+    --spacing-small: 20px;
+    --spacing-medium: 40px;
+    --spacing-large: 80px;
 
     --font-manrope: "Manrope", sans-serif;
     --font-inter: "Inter", sans-serif;
@@ -17,6 +19,7 @@
 @layer base{
     *{
         font-family: var(--font-inter);
+        box-sizing: border-box;
     }
     body{
         width: 100%;

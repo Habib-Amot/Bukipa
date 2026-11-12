@@ -9,6 +9,10 @@ dependencies = [
     "langchain>=1.4.7",
     "langchain-core>=1.7.0",
     "langchain-google-genai>=4.4.2",
+    "psycopg>=3.3.6",
     "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+    "scrapingbee>=2.2.0",
+    "sqlalchemy>=2.1.6",
     "uvicorn[standard]>=0.54.0",
 ]
