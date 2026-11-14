@@ -1,0 +1,113 @@
+{
+    "transactions": [
+        {
+            "date": "2024-06-01",
+            "description": "Payment to John Doe",
+            "amount": "$100.00",
+            "type": "debit",
+            "sendTo": "John Doe",
+            "receiveFrom": "Jane Smith",
+            "tnxId": "TXN001"
+        },
+        {
+            "date": "2024-06-02",
+            "description": "Refund from Store",
+            "amount": "$50.00",
+            "type": "credit",
+            "sendTo": "Store",
+            "receiveFrom": "John Doe",
+            "tnxId": "TXN002"
+        },
+        {
+            "date": "2024-06-03",
+            "description": "Grocery Shopping",
+            "amount": "$84.35",
+            "type": "debit",
+            "sendTo": "Fresh Mart",
+            "receiveFrom": "John Doe",
+            "tnxId": "TXN003"
+        },
+        {
+            "date": "2024-06-04",
+            "description": "Salary Payment",
+            "amount": "$3,200.00",
+            "type": "credit",
+            "sendTo": "Acme Corp",
+            "receiveFrom": "John Doe",
+            "tnxId": "TXN004"
+        },
+        {
+            "date": "2024-06-05",
+            "description": "Electricity Bill",
+            "amount": "$120.50",
+            "type": "debit",
+            "sendTo": "City Power Ltd",
+            "receiveFrom": "John Doe",
+            "tnxId": "TXN005"
+        },
+        {
+            "date": "2024-06-07",
+            "description": "Netflix Subscription",
+            "amount": "$15.99",
+            "type": "debit",
+            "sendTo": "Netflix",
+            "receiveFrom": "John Doe",
+            "tnxId": "TXN006"
+        },
+        {
+            "date": "2024-06-09",
+            "description": "Payment from Client",
+            "amount": "$450.00",
+            "type": "credit",
+            "sendTo": "Jane Smith",
+            "receiveFrom": "John Doe",
+            "tnxId": "TXN007"
+        },
+        {
+            "date": "2024-06-10",
+            "description": "Fuel Purchase",
+            "amount": "$45.20",
+            "type": "debit",
+            "sendTo": "Shell Station",
+            "receiveFrom": "John Doe",
+            "tnxId": "TXN008"
+        },
+        {
+            "date": "2024-06-12",
+            "description": "Restaurant Dinner",
+            "amount": "$68.75",
+            "type": "debit",
+            "sendTo": "Olive Garden",
+            "receiveFrom": "John Doe",
+            "tnxId": "TXN009"
+        },
+        {
+            "date": "2024-06-14",
+            "description": "Interest Earned",
+            "amount": "$12.40",
+            "type": "credit",
+            "sendTo": "First National Bank",
+            "receiveFrom": "John Doe",
+            "tnxId": "TXN010"
+        },
+        {
+            "date": "2024-06-15",
+            "description": "Online Course Purchase",
+            "amount": "$199.00",
+            "type": "debit",
+            "sendTo": "Udemy",
+            "receiveFrom": "John Doe",
+            "tnxId": "TXN011"
+        },
+        {
+            "date": "2024-06-18",
+            "description": "Transfer from Friend",
+            "amount": "$75.00",
+            "type": "credit",
+            "sendTo": "Mike Johnson",
+            "receiveFrom": "John Doe",
+            "tnxId": "TXN012"
+        }
+    ]
+}
+            
