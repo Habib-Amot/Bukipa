@@ -3,7 +3,10 @@ import { Route, createBrowserRouter, createRoutesFromElements, RouterProvider } 
 import HomePage from "@/pages/Home"
 import LoginPage from "@/pages/Login"
 import AccountPage from "@/pages/Account"
+import SettingsPage from "@/pages/Settings"
+import TransactionsPage from "@/pages/Transactions"
 import ProtectedRoute from "@components/ProtectedRoute"
+import NewTransactionsPage from "@/pages/NewTransactions"
 import DashboardLayout from "@components/Layout/DashboardLayout"
 
 function App() {
@@ -20,7 +23,10 @@ function App() {
           </ProtectedRoute>}
         >
           <Route index element={<HomePage/>}/>
-          <Route path="account" element={<AccountPage/>}/>
+          <Route path="accounts" element={<AccountPage/>}/>
+          <Route path="transactions" element={<TransactionsPage/>}/>
+          <Route path="new-transactions" element={<NewTransactionsPage/>}/>
+          <Route path="settings" element={<SettingsPage/>}/>
         </Route>
         
       </Route>

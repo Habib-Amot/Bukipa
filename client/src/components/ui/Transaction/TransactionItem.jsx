@@ -5,7 +5,9 @@ const TransactionItem = ({date, amount, description, type, sendTo, receiveFrom, 
       <p>{date}</p>
       <p>{amount}</p>
       <p>{description}</p>
-      <p>{type}</p>
+      <p className={`${type.toLowerCase() === 'credit' ? 'text-green-500' : 'text-red-500'} font-semibold`}>
+        {type}
+      </p>
       <p>{sendTo}</p>
       <p>{receiveFrom}</p>
       <p>{tnxId}</p>

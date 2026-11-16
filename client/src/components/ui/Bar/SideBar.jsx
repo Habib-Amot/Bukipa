@@ -15,7 +15,7 @@ const SideBar = () => {
         { icon: <LucideSettings />, label: "Settings" },
     ];
   return (
-    <div className="w-full h-full flex flex-col p-4 bg-gray-900 pb-20">
+    <div className="w-full h-screen flex flex-col p-4 bg-gray-900 pb-20">
       <div className="banner flex items-center gap-2 mb-8">
           <img src={logo} alt="Logo" className="w-16 h-16"/>
           <h1 className="text-2xl font-black text-backgroundColor">Bukipa</h1>

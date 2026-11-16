@@ -1,16 +1,14 @@
-import { useEffect, useState } from "react"
 import { 
     LucideWallet, LucideWalletCards, LucideWallet2, LucideDatabase, LucideChevronRight  
 } from "lucide-react"
 
-import getTransactions from "@/apis/transactions"
 import MetricCard from "@components/ui/Cards/MetricCard"
 import ContentNavBar from "@components/ui/Bar/NavBar/ContentNavBar"
 import TransactionItem from "@components/ui/Transaction/TransactionItem"
+import useTransactions from "@/hooks/transactions"
 
 const HomePage = () => {
-    let [ transactions, setTransactions ] = useState([null])
-    let [ isLoading, setIsLoading ] = useState(true)
+    let { transactions, isLoading } = useTransactions();
 
     let metricValues = [
         { metricIcon: <LucideWallet />, metricTitle: "Total Balance", metricValue: "$10,000", active: true},
@@ -19,20 +17,6 @@ const HomePage = () => {
         { metricIcon: <LucideDatabase />, metricTitle: "Data Storage", metricValue: "500 MB", active: false}
     ]
 
-    useEffect(() => {
-        // Fetch transactions from the API
-        const fetchTransactions = async () => {
-            try {
-                const response = await getTransactions();
-                setIsLoading(false);
-                setTransactions(response.data);
-            } catch (error) {
-                console.error("Error fetching transactions:", error);
-            }
-        };
-
-        fetchTransactions();
-    }, []);
 
   return (
     <div className="flex flex-col gap-10 w-full h-full min-h-full">
