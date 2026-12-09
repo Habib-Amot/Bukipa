@@ -1,0 +1,304 @@
+.nt-page {
+  --green: #1db954;
+  --green-dark: #148a3c;
+  --lime: #b4e33f;
+  --ink: #1b2a22;
+  --muted: #5d6b63;
+  --line: #d9e0db;
+  --danger: #b3261e;
+  --bg-soft: #f4f8f5;
+
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  box-sizing: border-box;
+}
+
+.nt-page *,
+.nt-page *::before,
+.nt-page *::after {
+  box-sizing: border-box;
+}
+
+.nt-header h1 {
+  margin: 0 0 4px;
+  font-size: 1.6rem;
+}
+
+.nt-header p {
+  margin: 0 0 24px;
+  color: var(--muted);
+}
+
+/* Form + preview layout */
+.nt-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+@media (min-width: 860px) {
+  .nt-layout {
+    grid-template-columns: minmax(0, 1fr) 280px;
+  }
+}
+
+.nt-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.nt-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+@media (min-width: 560px) {
+  .nt-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Fields */
+.nt-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.nt-field label {
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.nt-optional {
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.nt-field input,
+.nt-field select,
+.nt-field textarea {
+  width: 100%;
+  padding: 10px 12px;
+  font: inherit;
+  color: inherit;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.nt-field input:focus-visible,
+.nt-field select:focus-visible,
+.nt-field textarea:focus-visible,
+.nt-type input:focus-visible + *,
+.nt-check input:focus-visible,
+.nt-btn:focus-visible {
+  outline: 3px solid var(--lime);
+  outline-offset: 2px;
+}
+
+.nt-field input[aria-invalid="true"],
+.nt-field select[aria-invalid="true"] {
+  border-color: var(--danger);
+}
+
+.nt-error {
+  color: var(--danger);
+  font-size: 0.85rem;
+}
+
+.nt-hint {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+/* Money in / out toggle */
+.nt-type {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.nt-type legend {
+  padding: 0;
+  margin-bottom: 6px;
+  font-weight: 600;
+  font-size: 0.92rem;
+  float: left;
+  width: 100%;
+}
+
+.nt-type label {
+  position: relative;
+  padding: 12px;
+  text-align: center;
+  cursor: pointer;
+  font-weight: 500;
+  background: #fff;
+}
+
+.nt-type label + label {
+  border-left: 1px solid var(--line);
+}
+
+.nt-type input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.nt-type label:has(input:focus-visible) {
+  outline: 3px solid var(--lime);
+  outline-offset: -3px;
+}
+
+.nt-type label.is-credit {
+  background: var(--green);
+  color: #fff;
+}
+
+.nt-type label.is-debit {
+  background: var(--ink);
+  color: #fff;
+}
+
+/* Checkbox */
+.nt-check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.nt-check input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--green);
+}
+
+/* Messages */
+.nt-message {
+  padding: 12px 14px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.nt-message--success {
+  background: #e8f7ee;
+  border: 1px solid var(--green);
+}
+
+.nt-message--error {
+  background: #fdecea;
+  border: 1px solid var(--danger);
+  color: var(--danger);
+}
+
+/* Buttons */
+.nt-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.nt-btn {
+  padding: 11px 18px;
+  font: inherit;
+  font-weight: 600;
+  color: var(--ink);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.nt-btn:hover:not(:disabled) {
+  background: var(--bg-soft);
+}
+
+.nt-btn--primary {
+  color: #fff;
+  background: var(--green);
+  border-color: var(--green);
+}
+
+.nt-btn--primary:hover:not(:disabled) {
+  background: var(--green-dark);
+}
+
+.nt-btn--ghost {
+  border-color: transparent;
+  color: var(--muted);
+}
+
+.nt-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Preview panel */
+.nt-summary {
+  padding: 18px;
+  background: var(--bg-soft);
+  border-radius: 8px;
+}
+
+@media (min-width: 860px) {
+  .nt-summary {
+    position: sticky;
+    top: 16px;
+  }
+}
+
+.nt-summary h2 {
+  margin: 0 0 12px;
+  font-size: 1rem;
+}
+
+.nt-summary-desc {
+  margin: 0;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.nt-summary-amount {
+  margin: 4px 0 16px;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.nt-summary-amount--credit {
+  color: var(--green-dark);
+}
+
+.nt-summary-amount--debit {
+  color: var(--ink);
+}
+
+.nt-summary dl {
+  margin: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.nt-summary dt {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.nt-summary dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}

@@ -11,14 +11,14 @@
     --spacing-medium: 40px;
     --spacing-large: 80px;
 
-    --font-manrope: "Manrope", sans-serif;
-    --font-inter: "Inter", sans-serif;
+    --font-manrope: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --font-inter: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 
 }
 
 @layer base{
     *{
-        font-family: var(--font-inter);
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
         box-sizing: border-box;
     }
     body{

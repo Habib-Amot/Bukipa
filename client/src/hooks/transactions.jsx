@@ -2,8 +2,9 @@ import { useState, useEffect } from "react";
 import getTransactions from "@/apis/transactions";
 
 export default function useTransactions(){
-    let [ transactions, setTransactions ] = useState([null])
+    let [ error, setError ] = useState(false)
     let [ isLoading, setIsLoading ] = useState(true)
+    let [ transactions, setTransactions ] = useState([null])
 
     useEffect(() => {
         // Fetch transactions from the API
@@ -12,13 +13,13 @@ export default function useTransactions(){
                 const response = await getTransactions();
                 setIsLoading(false);
                 setTransactions(response.data);
-            } catch (error) {
-                console.error("Error fetching transactions:", error);
+            } catch {
+                setError(true)
             }
         };
 
         fetchTransactions();
     }, []);
 
-    return { transactions, isLoading }
+    return { transactions, error, isLoading }
 }

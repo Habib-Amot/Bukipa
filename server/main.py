@@ -37,3 +37,7 @@ def login(data: AuthSchema, db_conn:Connection = Depends(get_db_connection)):
                 "access": "w45678ujnbw2"
             }
         }
+
+
+
+

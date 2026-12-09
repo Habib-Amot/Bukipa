@@ -8,7 +8,7 @@ import TransactionItem from "@components/ui/Transaction/TransactionItem"
 import useTransactions from "@/hooks/transactions"
 
 const HomePage = () => {
-    let { transactions, isLoading } = useTransactions();
+    let { transactions, error, isLoading } = useTransactions();
 
     let metricValues = [
         { metricIcon: <LucideWallet />, metricTitle: "Total Balance", metricValue: "$10,000", active: true},
@@ -49,7 +49,7 @@ const HomePage = () => {
             <p className="font-bold">Receive From</p>
             <p className="font-bold">Transaction ID</p>
         </div>
-        { isLoading ? (
+        { error ? <p className="text-red-500 font-semibold text-sm">Error Loading Transactions..... please check your internet connection</p> : isLoading ? (
             <p className="text-gray-500">Loading transactions...</p>
         ) : (
             transactions.map((tx, index) => (
